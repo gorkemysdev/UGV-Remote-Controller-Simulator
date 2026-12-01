@@ -13,11 +13,11 @@ No external packages are required—only Python's standard library.
 
 1. **Start the simulator (server):**
 
-   python kb_remote_sim.py
+   python remote_controller_sim.py
 
 2. **Start the receiver (client) in a second terminal:**
 
-python ex_receiver.py
+   python receiver_sim.py
 
 ## Simulator Commands
 
