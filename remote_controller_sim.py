@@ -30,12 +30,12 @@ def package_encoder():
     return b"\x0f" + channel_bytes + bytes([flags, 0x00])
 
 def keyboard_input():
-    print("Commands: manual, autonomus, standby  \n          forward, backward, left, right, stop  \n          estop, reset, fs", flush=True)
+    print("Commands: manual, autonomous, standby  \n          forward, backward, left, right, stop  \n          estop, reset, fs", flush=True)
     while True:
         cmd = input().strip().lower() 
         if cmd == "manual":
             state["mode"] = 992
-        elif cmd == "autonomus":
+        elif cmd == "autonomous":
             state["mode"] = 1811
         elif cmd == "standby":
             state["mode"] = 172
